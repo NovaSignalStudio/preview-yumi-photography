@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yumi Photography — Fotografi di Matrimonio Roma</title>
+<meta name="description" content="Yumi Photography – Elisa ed Emanuele. Fotografi di matrimonio specializzati in reportage naturale. Roma e tutta Italia. 5.0★ su 22 recensioni.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* ── RESET ─────────────────────────────── */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;font-weight:300;background:#fff;color:#111;overflow-x:hidden;cursor:none}
+img{display:block;max-width:100%}
+a{text-decoration:none;color:inherit}
+
+/* ── CURSOR (desktop only) ─────────────── */
+@media(pointer:fine){
+  #dot,#ring{position:fixed;pointer-events:none;z-index:9999;border-radius:50%;transform:translate(-50%,-50%)}
+  #dot{width:5px;height:5px;background:#111;transition:width .2s,height .2s,background .2s}
+  #ring{width:32px;height:32px;border:1px solid rgba(0,0,0,.2);z-index:9998;transition:width .3s,height .3s,border-color .3s}
+  body.h #dot{width:9px;height:9px}
+  body.h #ring{width:52px;height:52px;border-color:#111}
+}
+
+/* ── NAV ────────────────────────────────── */
+nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:center;justify-content:space-between;padding:28px 56px;transition:padding .4s,background .5s,backdrop-filter .5s}
+nav.s{padding:18px 56px;background:rgba(255,255,255,.94);backdrop-filter:blur(20px);border-bottom:1px solid rgba(0,0,0,.07)}
+.n-logo{font-family:'Instrument Serif',serif;font-size:20px;color:#000;letter-spacing:-.01em;line-height:1}
+.n-logo em{font-style:italic;color:#888}
+.n-links{display:flex;align-items:center;gap:32px;list-style:none}
+.n-links a{font-size:12px;color:#444;letter-spacing:.04em;transition:color .2s}
+.n-links a:hover{color:#000}
+.n-pill{background:#000;color:#fff!important;padding:10px 24px;border-radius:999px;font-size:12px;transition:transform .2s,background .2s!important;letter-spacing:.03em}
+.n-pill:hover{transform:scale(1.04);background:#333!important}
+
+.burger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;z-index:300}
+.burger span{display:block;width:22px;height:1px;background:#000;transition:all .3s}
+.burger.x span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger.x span:nth-child(2){opacity:0}
+.burger.x span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* ── MOBILE NAV ─────────────────────────── */
+.mnav{display:none;position:fixed;inset:0;background:#fff;z-index:190;flex-direction:column;align-items:flex-start;justify-content:flex-end;padding:48px 40px;gap:0}
+.mnav.o{display:flex}
+.mnav a{font-family:'Instrument Serif',serif;font-size:clamp(36px,10vw,56px);color:#000;line-height:1.15;border-bottom:1px solid #f0f0f0;width:100%;padding:12px 0;transition:color .2s}
+.mnav a:first-child{border-top:1px solid #f0f0f0}
+.mnav a:hover{color:#888}
+.mnav-foot{display:flex;gap:16px;margin-top:32px;flex-wrap:wrap}
+.mnav-foot a{font-size:12px;color:#888;letter-spacing:.04em;border:1px solid #e8e8e8;padding:8px 18px;border-radius:999px;transition:border-color .2s,color .2s}
+.mnav-foot a:hover{border-color:#000;color:#000}
+
+/* ── HERO — FULLSCREEN SPLIT ───────────── */
+#hero{height:100svh;display:grid;grid-template-columns:1fr 1fr;position:relative;overflow:hidden}
+.hero-left{display:flex;flex-direction:column;justify-content:flex-end;padding:0 64px 72px;position:relative;z-index:2;background:#fff}
+.hero-right{position:relative;overflow:hidden}
+.hero-right img{width:100%;height:100%;object-fit:cover;object-position:center;transform:scale(1.06);animation:zhero 14s ease forwards}
+@keyframes zhero{to{transform:scale(1)}}
+.hero-right::after{content:'';position:absolute;inset:0;background:linear-gradient(to right,#fff 0%,transparent 18%)}
+
+.h-eyebrow{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:#555;margin-bottom:28px;animation:up .7s ease .2s both}
+.h-title{font-family:'Instrument Serif',serif;font-size:clamp(52px,5.5vw,88px);line-height:.97;letter-spacing:-.02em;color:#000;animation:up .9s ease .35s both}
+.h-title em{font-style:italic;color:#777}
+.h-title .line{overflow:hidden;display:block}
+.h-title .line span{display:block}
+
+.h-sub{font-size:14px;line-height:1.85;color:#555;max-width:360px;margin-top:28px;animation:up .8s ease .6s both}
+.h-ctas{display:flex;gap:12px;margin-top:36px;animation:up .8s ease .75s both;flex-wrap:wrap}
+.btn-b{display:inline-block;background:#000;color:#fff;padding:13px 36px;border-radius:999px;font-size:12px;letter-spacing:.04em;transition:transform .2s,background .2s}
+.btn-b:hover{transform:scale(1.04);background:#222}
+.btn-o{display:inline-block;border:1px solid #d8d8d8;color:#666;padding:13px 28px;border-radius:999px;font-size:12px;letter-spacing:.03em;transition:border-color .2s,color .2s}
+.btn-o:hover{border-color:#000;color:#000}
+
+.h-stats{display:flex;gap:36px;margin-top:56px;padding-top:36px;border-top:1px solid #f0f0f0;animation:up .8s ease .9s both;flex-wrap:wrap}
+.h-stat-n{font-family:'Instrument Serif',serif;font-size:32px;color:#000;line-height:1}
+.h-stat-l{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#888;margin-top:4px}
+
+.h-scroll{position:absolute;bottom:40px;right:56px;display:flex;flex-direction:column;align-items:center;gap:8px;z-index:3;animation:fadeI .8s ease 1.1s both}
+.h-scroll span{font-size:9px;letter-spacing:.28em;text-transform:uppercase;color:#bbb;writing-mode:vertical-rl}
+.scroll-bar{width:1px;height:44px;background:linear-gradient(to bottom,#bbb,transparent);animation:scb 2.2s ease infinite}
+@keyframes scb{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+@keyframes up{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes fadeI{from{opacity:0}to{opacity:1}}
+
+/* ── TICKER ─────────────────────────────── */
+.ticker{overflow:hidden;border-top:1px solid #f0f0f0;border-bottom:1px solid #f0f0f0;padding:18px 0;background:#fafafa}
+.ticker-t{display:flex;gap:52px;animation:tk 24s linear infinite;white-space:nowrap;will-change:transform}
+.ticker-t span{font-family:'Instrument Serif',serif;font-size:18px;font-style:italic;color:#d8d8d8;flex-shrink:0}
+.ticker-t span.hi{color:#111}
+@keyframes tk{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ── REVEAL ─────────────────────────────── */
+.rv{opacity:0;transform:translateY(32px);transition:opacity .9s ease,transform .9s ease}
+.rl{opacity:0;transform:translateX(-32px);transition:opacity .9s ease,transform .9s ease}
+.rr{opacity:0;transform:translateX(32px);transition:opacity .9s ease,transform .9s ease}
+.rv.in,.rl.in,.rr.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}.d4{transition-delay:.4s}.d5{transition-delay:.5s}
+
+/* ── SECTION TOKENS ────────────────────── */
+.ey{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:#666;margin-bottom:18px}
+.hl{font-family:'Instrument Serif',serif;font-size:clamp(36px,4vw,62px);line-height:1.06;letter-spacing:-.02em;color:#000}
+.hl em{font-style:italic;color:#777}
+.bd{font-size:14px;line-height:1.9;color:#555;margin-top:14px}
+.bd strong{color:#111;font-weight:400}
+
+/* ── ABOUT ──────────────────────────────── */
+#about{display:grid;grid-template-columns:1fr 1fr;max-width:100%;overflow:hidden}
+.about-photos{position:relative;min-height:600px;background:#f7f7f7}
+.about-photos .ph1{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.about-photos .ph2{position:absolute;bottom:40px;right:-1px;width:46%;aspect-ratio:3/4;object-fit:cover;border:5px solid #fff;box-shadow:0 12px 40px rgba(0,0,0,.12)}
+.about-yr{position:absolute;top:40px;left:40px;font-family:'Instrument Serif',serif;font-size:120px;color:rgba(255,255,255,.18);line-height:1;letter-spacing:-.04em;z-index:1;pointer-events:none}
+.about-copy{padding:96px 80px;display:flex;flex-direction:column;justify-content:center;background:#fff}
+.a-nums{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:48px;padding-top:40px;border-top:1px solid #f0f0f0}
+.an-n{font-family:'Instrument Serif',serif;font-size:44px;color:#000;line-height:1}
+.an-l{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#999;margin-top:6px}
+
+/* ── GALLERY ────────────────────────────── */
+#gallery{background:#fff;padding:96px 0 0}
+.gal-top{padding:0 64px 48px;display:flex;justify-content:space-between;align-items:flex-end}
+.btn-arr{display:inline-flex;align-items:center;gap:10px;font-size:12px;color:#555;letter-spacing:.04em;border-bottom:1px solid #ccc;padding-bottom:2px;transition:color .2s,border-color .2s}
+.btn-arr:hover{color:#000;border-color:#000}
+.g-grid{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:70px;gap:3px}
+.gi{overflow:hidden;position:relative;cursor:none}
+.gi img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.25,.46,.45,.94)}
+.gi:hover img{transform:scale(1.07)}
+.gi-c{position:absolute;bottom:0;left:0;right:0;padding:8px 12px 10px;background:linear-gradient(transparent,rgba(0,0,0,.55));font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.85);opacity:0;transition:opacity .35s}
+.gi:hover .gi-c{opacity:1}
+.gi:nth-child(1){grid-column:span 5;grid-row:span 6}
+.gi:nth-child(2){grid-column:span 4;grid-row:span 4}
+.gi:nth-child(3){grid-column:span 3;grid-row:span 4}
+.gi:nth-child(4){grid-column:span 4;grid-row:span 2}
+.gi:nth-child(5){grid-column:span 3;grid-row:span 2}
+.gi:nth-child(6){grid-column:span 5;grid-row:span 5}
+.gi:nth-child(7){grid-column:span 4;grid-row:span 5}
+.gi:nth-child(8){grid-column:span 3;grid-row:span 5}
+.gi:nth-child(9){grid-column:span 4;grid-row:span 4}
+.gi:nth-child(10){grid-column:span 4;grid-row:span 4}
+.gi:nth-child(11){grid-column:span 4;grid-row:span 4}
+.gi:nth-child(12){grid-column:span 5;grid-row:span 3}
+
+/* ── SERVICES ───────────────────────────── */
+#services{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #f0f0f0}
+.srv-left{padding:96px 72px;border-right:1px solid #f0f0f0;background:#fff}
+.srv-right{padding:96px 72px;background:#fafafa}
+.srv-list{margin-top:36px}
+.si{border-bottom:1px solid #f0f0f0;cursor:pointer}
+.si:first-child{border-top:1px solid #f0f0f0}
+.si-head{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0}
+.si-title{font-family:'Instrument Serif',serif;font-size:21px;color:#000}
+.si-ico{font-size:18px;color:#ccc;transition:transform .35s,color .25s;line-height:1}
+.si:hover .si-ico,.si.o .si-ico{color:#000}
+.si.o .si-ico{transform:rotate(-45deg)}
+.si-body{font-size:13px;line-height:1.85;color:#555;max-height:0;overflow:hidden;transition:max-height .45s ease,padding .3s}
+.si.o .si-body{max-height:160px;padding-bottom:20px}
+.si-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
+.stg{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#777;border:1px solid #ddd;padding:4px 12px;border-radius:999px}
+
+.pack{border:1px solid #ebebeb;background:#fff;margin-top:32px}
+.pr{display:flex;align-items:flex-start;gap:12px;padding:16px 20px;border-bottom:1px solid #f8f8f8;font-size:13px;color:#555;line-height:1.5}
+.pr:last-child{border:none}
+.pr-dot{width:4px;height:4px;border-radius:50%;background:#000;flex-shrink:0;margin-top:6px}
+.pay{margin-top:20px;padding:18px 20px;background:#fff;border-left:2px solid #000}
+.pay strong{font-size:11px;font-weight:500;color:#000;display:block;margin-bottom:5px;letter-spacing:.08em;text-transform:uppercase}
+.pay p{font-size:13px;color:#888;line-height:1.7}
+
+/* ── SPLIT EQUIPMENT ────────────────────── */
+.eq-split{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #f0f0f0}
+.eq-img{overflow:hidden;min-height:560px}
+.eq-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 8s ease}
+.eq-img:hover img{transform:scale(1.04)}
+.eq-copy{padding:96px 72px;display:flex;flex-direction:column;justify-content:center;background:#fff}
+.eq-list{margin-top:28px}
+.eq-row{display:flex;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid #f0f0f0;font-size:13px;color:#444}
+.eq-row:last-child{border:none}
+.eq-d{width:3px;height:3px;border-radius:50%;background:#000;flex-shrink:0}
+
+/* ── FAQ ─────────────────────────────────── */
+#faq{padding:96px 0;background:#fafafa;border-top:1px solid #f0f0f0}
+.faq-in{max-width:1360px;margin:0 auto;padding:0 64px;display:grid;grid-template-columns:340px 1fr;gap:80px}
+.faq-list{margin-top:2px}
+.fq{border-bottom:1px solid #ebebeb;cursor:pointer}
+.fq:first-child{border-top:1px solid #ebebeb}
+.fq-q{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;font-size:14px;color:#222;font-weight:300;line-height:1.4}
+.fq-q::after{content:'+';font-size:20px;font-weight:200;color:#999;flex-shrink:0;transition:transform .3s,color .3s}
+.fq.o .fq-q::after{transform:rotate(45deg);color:#000}
+.fq-a{font-size:13px;line-height:1.85;color:#555;max-height:0;overflow:hidden;transition:max-height .45s ease,padding-bottom .3s}
+.fq.o .fq-a{max-height:200px;padding-bottom:20px}
+
+/* ── REVIEWS ────────────────────────────── */
+#reviews{padding:96px 0;background:#fff;border-top:1px solid #f0f0f0}
+.rev-top{max-width:1360px;margin:0 auto;padding:0 64px 56px;display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:24px}
+.r-badge{display:inline-flex;align-items:center;gap:14px;padding:12px 24px;background:#fafafa;border:1px solid #f0f0f0}
+.rn{font-family:'Instrument Serif',serif;font-size:40px;color:#000;line-height:1}
+.rd .stars{display:block;font-size:12px;letter-spacing:2px;color:#222}
+.rd span{font-size:11px;color:#666}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid #f0f0f0;border-bottom:1px solid #f0f0f0}
+.rc{padding:48px 56px;border-right:1px solid #f0f0f0;position:relative}
+.rc:last-child{border-right:none}
+.rc::before{content:'\201C';font-family:'Instrument Serif',serif;font-size:72px;color:#f0f0f0;position:absolute;top:28px;left:40px;line-height:1}
+.rc .stars{font-size:11px;letter-spacing:2px;color:#222;margin-bottom:16px}
+.rc-txt{font-size:14px;line-height:1.85;color:#555;font-style:italic;position:relative;z-index:1;margin-bottom:24px}
+.rc-auth{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#000}
+
+/* ── CONTACT ─────────────────────────────── */
+#contact{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #f0f0f0}
+.cl{padding:96px 72px;background:#fff;border-right:1px solid #f0f0f0}
+.cl>p{font-size:14px;line-height:1.9;color:#555;margin-top:14px}
+.ch-list{margin-top:40px}
+.ch{display:flex;align-items:center;gap:16px;padding:18px 0;border-bottom:1px solid #f5f5f5;cursor:none;transition:opacity .2s}
+.ch:first-child{border-top:1px solid #f5f5f5}
+.ch:hover{opacity:.6}
+.ch-ico{width:34px;height:34px;background:#f5f5f5;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0}
+.ch-lb{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#888;display:block;margin-bottom:3px}
+.ch-vl{font-size:13px;color:#000}
+
+.cf{padding:96px 72px;background:#fafafa}
+.cf h3{font-family:'Instrument Serif',serif;font-size:32px;line-height:1.1;color:#000;margin-bottom:36px;letter-spacing:-.01em}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fg{display:flex;flex-direction:column;gap:8px;margin-bottom:14px}
+.fg label{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#777}
+.fg input,.fg select,.fg textarea{border:1px solid #e8e8e8;color:#000;padding:13px 16px;font-family:'Inter',sans-serif;font-size:13px;font-weight:300;width:100%;outline:none;background:#fff;-webkit-appearance:none;border-radius:0;transition:border-color .25s}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:#000}
+.fg select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%23bbb'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:36px}
+.fg textarea{height:90px;resize:none}
+.btn-sub{width:100%;padding:16px;background:#000;color:#fff;border:none;font-family:'Inter',sans-serif;font-size:12px;letter-spacing:.08em;cursor:pointer;transition:background .2s;margin-top:8px}
+.btn-sub:hover{background:#222}
+
+/* ── FOOTER ─────────────────────────────── */
+footer{background:#0a0a0a;color:#fff;padding:72px 64px 40px}
+.ft-top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:48px;margin-bottom:56px}
+.ft-logo{font-family:'Instrument Serif',serif;font-size:32px;letter-spacing:-.01em}
+.ft-logo em{font-style:italic;color:#555}
+.ft-tag{font-size:12px;color:#555;margin-top:10px;letter-spacing:.06em}
+.ft-cols{display:flex;gap:56px;flex-wrap:wrap}
+.ft-col h5{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:#444;margin-bottom:18px}
+.ft-col a,.ft-col p{display:block;font-size:13px;color:#555;margin-bottom:10px;transition:color .2s}
+.ft-col a:hover{color:#fff}
+.ft-bot{display:flex;justify-content:space-between;align-items:center;padding-top:28px;border-top:1px solid #1a1a1a;flex-wrap:wrap;gap:10px}
+.ft-bot p{font-size:11px;color:#333}
+
+/* ── LIGHTBOX ───────────────────────────── */
+#lb{display:none;position:fixed;inset:0;background:rgba(5,5,5,.97);z-index:5000;align-items:center;justify-content:center}
+#lb.o{display:flex}
+#lb-img{max-width:88vw;max-height:88vh;object-fit:contain}
+.lbx{position:absolute;top:28px;right:36px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#555;cursor:pointer;transition:color .2s}
+.lbx:hover{color:#fff}
+.lbb{position:absolute;top:50%;transform:translateY(-50%);font-size:36px;color:#444;cursor:pointer;background:none;border:none;padding:0 24px;line-height:1;transition:color .2s}
+.lbb:hover{color:#fff}
+.lb-p{left:0}.lb-n{right:0}
+.lb-cap{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#444}
+
+/* ═══════════════════════════════════════
+   MOBILE — ≤768px
+══════════════════════════════════════ */
+@media(max-width:768px){
+  /* nav */
+  nav{padding:20px 24px}
+  nav.s{padding:14px 24px}
+  .n-links{display:none}
+  .burger{display:flex}
+
+  /* hero — stacked, full photo */
+  #hero{grid-template-columns:1fr;height:auto;min-height:100svh}
+  .hero-left{padding:0 24px 56px;justify-content:flex-end;min-height:100svh;position:relative;z-index:2;background:transparent}
+  .hero-right{position:absolute;inset:0;z-index:0}
+  .hero-right img{width:100%;height:100%;object-fit:cover}
+  .hero-right::after{background:linear-gradient(to top,rgba(0,0,0,.82) 0%,rgba(0,0,0,.35) 55%,rgba(0,0,0,.15) 100%)}
+  /* text becomes white on mobile */
+  .h-eyebrow{color:rgba(255,255,255,.75)}
+  .h-title{color:#fff}
+  .h-title em{color:rgba(255,255,255,.6)}
+  .h-sub{color:rgba(255,255,255,.75)}
+  .btn-o{border-color:rgba(255,255,255,.4);color:rgba(255,255,255,.85)}
+  .btn-o:hover{border-color:#fff;color:#fff}
+  .h-stats{border-top-color:rgba(255,255,255,.18)}
+  .h-stat-n{color:#fff}
+  .h-stat-l{color:rgba(255,255,255,.55)}
+  .h-scroll{display:none}
+
+  /* about */
+  #about{grid-template-columns:1fr}
+  .about-photos{min-height:320px}
+  .about-photos .ph2{width:42%;bottom:20px}
+  .about-yr{font-size:80px}
+  .about-copy{padding:56px 24px}
+  .a-nums{grid-template-columns:repeat(3,1fr);gap:12px}
+  .an-n{font-size:32px}
+
+  /* gallery */
+  #gallery{padding:72px 0 0}
+  .gal-top{padding:0 24px 36px;flex-direction:column;align-items:flex-start;gap:16px}
+  .g-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:140px}
+  .gi{grid-column:span 1!important;grid-row:span 1!important}
+
+  /* services */
+  #services{grid-template-columns:1fr}
+  .srv-left{padding:64px 24px;border-right:none;border-bottom:1px solid #f0f0f0}
+  .srv-right{padding:64px 24px}
+
+  /* eq split */
+  .eq-split{grid-template-columns:1fr}
+  .eq-img{min-height:280px}
+  .eq-copy{padding:64px 24px}
+
+  /* faq */
+  #faq{padding:72px 0}
+  .faq-in{grid-template-columns:1fr;gap:36px;padding:0 24px}
+
+  /* reviews */
+  #reviews{padding:72px 0}
+  .rev-top{padding:0 24px 40px;flex-direction:column;align-items:flex-start}
+  .rev-grid{grid-template-columns:1fr}
+  .rc{border-right:none;border-bottom:1px solid #f0f0f0;padding:40px 24px}
+  .rc:last-child{border-bottom:none}
+
+  /* contact */
+  #contact{grid-template-columns:1fr}
+  .cl{padding:64px 24px;border-right:none;border-bottom:1px solid #f0f0f0}
+  .cf{padding:64px 24px}
+  .frow{grid-template-columns:1fr}
+
+  /* footer */
+  footer{padding:56px 24px 32px}
+  .ft-top{flex-direction:column;gap:36px}
+  .ft-cols{flex-direction:column;gap:24px}
+  .ft-bot{flex-direction:column;text-align:center;gap:8px}
+}
+
+/* ─── TABLET 769–1024 ────────────────────── */
+@media(min-width:769px) and (max-width:1024px){
+  nav{padding:22px 36px}
+  nav.s{padding:14px 36px}
+  #hero{grid-template-columns:1fr 1fr}
+  .hero-left{padding:0 48px 64px}
+  #about,.eq-split{grid-template-columns:1fr 1fr}
+  .about-copy{padding:72px 48px}
+  .eq-copy{padding:72px 48px}
+  #services{grid-template-columns:1fr 1fr}
+  .srv-left{padding:72px 48px}
+  .srv-right{padding:72px 48px}
+  .faq-in{grid-template-columns:260px 1fr;padding:0 36px}
+  #contact{grid-template-columns:1fr 1fr}
+  .cl{padding:72px 48px}
+  .cf{padding:72px 48px}
+  .rev-grid{grid-template-columns:1fr 1fr}
+  .rc:nth-child(2){border-right:none}
+  .gal-top{padding:0 36px 40px}
+  footer{padding:64px 36px 36px}
+}
+</style>
+</head>
+<body>
+
+<div id="dot"></div>
+<div id="ring"></div>
+
+<!-- MOBILE NAV -->
+<div class="mnav" id="mnav">
+  <a href="#about" onclick="cM()">Storia</a>
+  <a href="#gallery" onclick="cM()">Galleria</a>
+  <a href="#services" onclick="cM()">Servizi</a>
+  <a href="#faq" onclick="cM()">FAQ</a>
+  <a href="#reviews" onclick="cM()">Recensioni</a>
+  <div class="mnav-foot">
+    <a href="https://wa.me/393281234567" target="_blank">💬 WhatsApp</a>
+    <a href="#contact" onclick="cM()">Preventivo →</a>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav id="nav">
+  <a class="n-logo" href="#">Yumi <em>Photography</em></a>
+  <ul class="n-links">
+    <li><a href="#about">Storia</a></li>
+    <li><a href="#gallery">Galleria</a></li>
+    <li><a href="#services">Servizi</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#reviews">Recensioni</a></li>
+    <li><a href="#contact" class="n-pill">Preventivo gratuito</a></li>
+  </ul>
+  <div class="burger" id="bur" onclick="tM()"><span></span><span></span><span></span></div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-left">
+    <p class="h-eyebrow">Fotografi di matrimonio · Roma · Dal 2016</p>
+    <h1 class="h-title">
+      Oltre il momento,<br>costruiamo <em>l'eterno.</em>
+    </h1>
+    <p class="h-sub">Elisa ed Emanuele documentano la vostra giornata con uno sguardo naturale, discreto e profondamente umano.</p>
+    <div class="h-ctas">
+      <a href="#contact" class="btn-b">Inizia il viaggio</a>
+      <a href="#gallery" class="btn-o">Scopri il portfolio</a>
+    </div>
+    <div class="h-stats">
+      <div class="rv d1"><div class="h-stat-n">5.0★</div><div class="h-stat-l">22 recensioni</div></div>
+      <div class="rv d2"><div class="h-stat-n">25+</div><div class="h-stat-l">Coppie</div></div>
+      <div class="rv d3"><div class="h-stat-n">9+</div><div class="h-stat-l">Anni</div></div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <img src="https://cdn0.matrimonio.com/vendor/4417/3_2/1280/jpg/d44-s_2_214417-176606768348605.jpeg" alt="Yumi Photography — matrimonio Roma" fetchpriority="high">
+  </div>
+  <div class="h-scroll"><span>Scroll</span><div class="scroll-bar"></div></div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-t">
+    <span class="hi">Yumi Photography</span><span>Reportage Matrimoniale</span><span class="hi">Roma · Italia · Estero</span><span>Fotografia Naturale</span><span class="hi">5.0 ★★★★★</span><span>Dal 2016</span><span class="hi">Elisa & Emanuele</span><span>Ogni Emozione, Per Sempre</span>
+    <span class="hi">Yumi Photography</span><span>Reportage Matrimoniale</span><span class="hi">Roma · Italia · Estero</span><span>Fotografia Naturale</span><span class="hi">5.0 ★★★★★</span><span>Dal 2016</span><span class="hi">Elisa & Emanuele</span><span>Ogni Emozione, Per Sempre</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-photos rl">
+    <img class="ph1" src="https://cdn0.matrimonio.com/vendor/4417/3_2/960/jpg/d70-s_2_214417-176599339822970.jpeg" alt="Laura e Giovanni">
+    <img class="ph2" src="https://cdn0.matrimonio.com/vendor/4417/3_2/960/jpg/c57-s_2_214417-161193277723120.jpeg" alt="Jorge e Hope">
+    <div class="about-yr">2016</div>
+  </div>
+  <div class="about-copy rr">
+    <p class="ey">Il nostro studio</p>
+    <h2 class="hl">Nati dalla passione,<br><em>guidati dall'emozione</em></h2>
+    <p class="bd">Siamo <strong>Elisa ed Emanuele</strong>, e dal 2016 raccontiamo storie d'amore attraverso la fotografia. Yumi nasce dall'incontro di due sensibilità che si completano.</p>
+    <p class="bd">Non amiamo le pose forzate. Preferiamo osservare, attendere, <strong>cogliere l'istante autentico</strong>. Siamo i primi ad emozionarci mentre scattiamo — e questo traspare in ogni immagine.</p>
+    <div class="a-nums">
+      <div class="rv d1"><div class="an-n">9+</div><div class="an-l">Anni</div></div>
+      <div class="rv d2"><div class="an-n">25+</div><div class="an-l">Coppie</div></div>
+      <div class="rv d3"><div class="an-n">5.0★</div><div class="an-l">Rating</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="gal-top rv">
+    <div>
+      <p class="ey">Il nostro lavoro</p>
+      <h2 class="hl">Storie <em>vere</em></h2>
+    </div>
+    <a href="#contact" class="btn-arr">Portfolio completo →</a>
+  </div>
+  <div class="g-grid">
+    <div class="gi"><img src="https://cdn0.matrimonio.com/vendor/4417/3_2/960/jpg/c5-s_2_214417-161193257940045.jpeg" alt="" loading="lazy"><div class="gi-c">Jorge & Hope</div></div>
+    <div class="gi"><img src="https://cdn0.matrimonio.com/vendor/4417/3_2/960/jpg/c39-s_2_214417-164744052829105.jpeg" alt="" loading="lazy"><div class="gi-c">Vanessa & Alessio</div></div>
+    <div class="gi"><img src="https://cdn0.matrimonio.com/vendor/4417/3_2/960/jpg/img-8306-s_2_214417-165640864985517.jpeg" alt="" loading="lazy"><div class="gi-c">Lauren & Valerio</div></div>
+    <div class="gi"><img src="https://cdn0.matrimonio.com/vendor/4417/3_2/960/jpg/c51-s_2_214417-161193276940033.jpeg" alt="" loading="lazy"><div class="gi-c">Jorge & Hope</div></div>
+    <div class="gi"><img src="https://cdn0.matrimonio.com/vendor/4417/3_2/960/jpg/img-8354-s_2_214417-165640850494272.jpeg" alt="" loading="lazy"><div class="gi-c">Lauren & Valerio</div></div>
+    <div class="gi"><img src="https://cdn0.matrimonio.com/vendor/4417/3_2/960/jpg/c66-s_2_214417-158135061632376.jpeg" alt="" loading="lazy"><div class="gi-c">Silvia & Damiano</div></div>
+    <div class="gi"><img src="https://cdn0.matrimonio.com/vendor/4417/3_2/960/jpg/img-9391-s_2_214417-165640940113285.jpeg" alt="" loading="lazy"><div class="gi-c">Lauren & Valerio</div></div>
+    <div class="gi"><img src="https://cdn0.matrimonio.com/vendor/4417/3_2/960/jpg/d29-s_2_214417-170177354223952.jpeg" alt="" loading="lazy"><div class="gi-c">Joanna & Roberto</div></div>
+    <div class="gi"><img src="https://cdn0.matrimonio.com/vendor/4417/3_2/960/jpg/b1-s_2_214417-164744047573036.jpeg" alt="" loading="lazy"><div class="gi-c">Vanessa & Alessio</div></div>
+    <div class="gi"><img src="https://cdn0.matrimonio.com/vendor/4417/3_2/960/jpg/img-8486-s_2_214417-165640344622758.jpeg" alt="" loading="lazy"><div class="gi-c">Lauren & Valerio</div></div>
+    <div class="gi"><img src="https://cdn0.matrimonio.com/vendor/4417/3_2/960/jpg/d97-s_2_214417-176599374152695.jpeg" alt="" loading="lazy"><div class="gi-c">Laura & Giovanni</div></div>
+    <div class="gi"><img src="https://cdn0.matrimonio.com/vendor/4417/3_2/960/jpg/e10-s_2_214417-170177326971744.jpeg" alt="" loading="lazy"><div class="gi-c">Joanna & Roberto</div></div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="srv-left rl">
+    <p class="ey">Cosa offriamo</p>
+    <h2 class="hl">Servizi su<br><em>misura per voi</em></h2>
+    <div class="srv-list">
+      <div class="si" onclick="tSi(this)">
+        <div class="si-head"><span class="si-title">Reportage Matrimoniale</span><span class="si-ico">↗</span></div>
+        <div class="si-body">Documentiamo l'intera giornata con un approccio naturale e spontaneo. Stile reportage che racconta la verità delle emozioni, senza forzature.<div class="si-tags"><span class="stg">Cerimonia</span><span class="stg">Ricevimento</span><span class="stg">Getting Ready</span></div></div>
+      </div>
+      <div class="si" onclick="tSi(this)">
+        <div class="si-head"><span class="si-title">Video Matrimoniale</span><span class="si-ico">↗</span></div>
+        <div class="si-body">Un film emozionale che cattura la dimensione sonora e visiva del vostro giorno più bello, in tutta la sua autenticità.<div class="si-tags"><span class="stg">Highlight Film</span><span class="stg">Full Day</span></div></div>
+      </div>
+      <div class="si" onclick="tSi(this)">
+        <div class="si-head"><span class="si-title">Pre & Post Matrimonio</span><span class="si-ico">↗</span></div>
+        <div class="si-body">Shooting di coppia prima del grande giorno per sciogliere l'imbarazzo e creare immagini spontanee. Post matrimonio per rivivere la magia.<div class="si-tags"><span class="stg">Engagement</span><span class="stg">Ritratti</span></div></div>
+      </div>
+      <div class="si" onclick="tSi(this)">
+        <div class="si-head"><span class="si-title">Album & Fotolibri</span><span class="si-ico">↗</span></div>
+        <div class="si-body">Album artigianali, mini album e album digitali di altissima qualità per custodire i vostri ricordi in modo raffinato ed elegante.<div class="si-tags"><span class="stg">Album</span><span class="stg">Mini Album</span><span class="stg">Digitale</span></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="srv-right rr">
+    <p class="ey">Incluso nel pack</p>
+    <h2 class="hl">Il cofanetto<br><em>della memoria</em></h2>
+    <p class="bd">Alla consegna riceverete un'elegante scatola di legno personalizzata, pensata per custodire i vostri ricordi con la stessa cura con cui abbiamo scattato.</p>
+    <div class="pack">
+      <div class="pr"><div class="pr-dot"></div>Scatola di legno personalizzata</div>
+      <div class="pr"><div class="pr-dot"></div>Pen-drive — selezione min. 400 files in alta risoluzione</div>
+      <div class="pr"><div class="pr-dot"></div>Set di stampe omaggio 10×15 cm</div>
+      <div class="pr"><div class="pr-dot"></div>Fotolibri aggiuntivi su richiesta</div>
+      <div class="pr"><div class="pr-dot"></div>Consegna entro 4 mesi dall'evento</div>
+      <div class="pr"><div class="pr-dot"></div>Galleria online privata per la condivisione</div>
+    </div>
+    <div class="pay">
+      <strong>Pagamento in due rate</strong>
+      <p>50% alla firma del contratto · 50% alla consegna del lavoro</p>
+    </div>
+    <a href="#contact" class="btn-b" style="display:inline-block;margin-top:28px">Richiedi disponibilità</a>
+  </div>
+</section>
+
+<!-- EQUIPMENT SPLIT -->
+<div class="eq-split">
+  <div class="eq-img rl">
+    <img src="https://cdn0.matrimonio.com/vendor/4417/3_2/960/jpg/img-7326-s_2_214417-165641377369863.jpeg" alt="Lucia e Sergio" loading="lazy">
+  </div>
+  <div class="eq-copy rr">
+    <p class="ey">Strumentazione</p>
+    <h2 class="hl">Tecnologia al<br>servizio dell'<em>anima</em></h2>
+    <p class="bd">Attrezzatura professionale di ultima generazione per una qualità impeccabile in ogni condizione. Cerchiamo sempre il giusto equilibrio tra moderno e classico.</p>
+    <div class="eq-list">
+      <div class="eq-row"><div class="eq-d"></div>Canon 5D Mark IV · Canon 6D</div>
+      <div class="eq-row"><div class="eq-d"></div>Nikon D750 · Nikon D700</div>
+      <div class="eq-row"><div class="eq-d"></div>Nikkor 24-70mm f/2.8 ED VR</div>
+      <div class="eq-row"><div class="eq-d"></div>Nikkor 70-200mm f/2.8 ED VR</div>
+      <div class="eq-row"><div class="eq-d"></div>Canon 24-70mm f/2.8 L · Canon 85mm f/1.8</div>
+      <div class="eq-row" style="border:none"><div class="eq-d"></div>Tradizionale · Artistico · Reportage</div>
+    </div>
+  </div>
+</div>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="faq-in">
+    <div class="rv">
+      <p class="ey">FAQ</p>
+      <h2 class="hl">Tutto quello<br>che volete<br><em>sapere</em></h2>
+    </div>
+    <div class="faq-list rv d2">
+      <div class="fq" onclick="tFq(this)"><div class="fq-q">Con quanto anticipo contattarvi?</div><div class="fq-a">Consigliamo almeno 2 mesi prima per garantire la disponibilità. Accettiamo però anche proposte dell'ultimo momento in base alle date libere.</div></div>
+      <div class="fq" onclick="tFq(this)"><div class="fq-q">Lavorate per più matrimoni nello stesso giorno?</div><div class="fq-a">Assolutamente no. Ogni matrimonio riceve la nostra presenza totale ed esclusiva. La vostra giornata è unica, la trattiamo come tale.</div></div>
+      <div class="fq" onclick="tFq(this)"><div class="fq-q">Effettuate trasferte fuori Roma?</div><div class="fq-a">Sì, operiamo in tutta Italia e all'estero. Il sovrapprezzo viene concordato in base alla distanza e alle specifiche dell'evento.</div></div>
+      <div class="fq" onclick="tFq(this)"><div class="fq-q">Quando riceveremo le foto?</div><div class="fq-a">Il servizio completo viene consegnato entro 4 mesi dall'evento, nell'elegante cofanetto di legno personalizzato.</div></div>
+      <div class="fq" onclick="tFq(this)"><div class="fq-q">Quante foto include il pacchetto?</div><div class="fq-a">Almeno 400 immagini post-prodotte in alta risoluzione, più stampe omaggio. Fotolibri aggiuntivi su richiesta.</div></div>
+      <div class="fq" onclick="tFq(this)"><div class="fq-q">Come funziona il pagamento?</div><div class="fq-a">50% alla firma del contratto per confermare la data, 50% alla consegna del lavoro finito.</div></div>
+      <div class="fq" onclick="tFq(this)"><div class="fq-q">Avete backup in caso di imprevisti?</div><div class="fq-a">Sì, lavoriamo in team e ci avvaliamo di collaboratori fidati. La vostra giornata è sempre al sicuro.</div></div>
+      <div class="fq" onclick="tFq(this)"><div class="fq-q">Posso vedere le foto online prima della consegna?</div><div class="fq-a">Sì, disponiamo di una galleria online privata per visualizzare le immagini in modo sicuro prima della consegna fisica.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="rev-top rv">
+    <div>
+      <p class="ey">Le coppie parlano</p>
+      <h2 class="hl">Le storie che <em>ci emozionano</em></h2>
+    </div>
+    <div class="r-badge">
+      <div class="rn">5.0</div>
+      <div class="rd"><span class="stars">★★★★★</span><span>22 recensioni verificate</span></div>
+    </div>
+  </div>
+  <div class="rev-grid">
+    <div class="rc rv d1">
+      <div class="stars">★★★★★</div>
+      <p class="rc-txt">Elisa ed Emanuele sono stati meravigliosi. Discreti, professionali, con un occhio straordinario. Ogni emozione catturata alla perfezione — le nostre foto sono semplicemente indimenticabili.</p>
+      <span class="rc-auth">Laura & Giovanni</span>
+    </div>
+    <div class="rc rv d2">
+      <div class="stars">★★★★★</div>
+      <p class="rc-txt">Il loro approccio naturale ci ha messo subito a nostro agio. Non si è quasi mai visto l'obiettivo, eppure hanno catturato ogni momento. Fotografie che raccontano esattamente come ci siamo sentiti.</p>
+      <span class="rc-auth">Vanessa & Alessio</span>
+    </div>
+    <div class="rc rv d3">
+      <div class="stars">★★★★★</div>
+      <p class="rc-txt">Silenziosi ma presenti al momento giusto. Il cofanetto di legno con le stampe è stata una sorpresa bellissima. Li consigliamo a tutte le coppie senza alcun dubbio.</p>
+      <span class="rc-auth">Silvia & Damiano</span>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="cl rl">
+    <p class="ey">Iniziamo insieme</p>
+    <h2 class="hl">La vostra storia<br>merita di essere<br><em>raccontata</em></h2>
+    <p>Scriveteci per verificare la disponibilità e ricevere un preventivo personalizzato. Risposta garantita entro 24 ore.</p>
+    <div class="ch-list">
+      <a href="https://wa.me/393281234567" class="ch" target="_blank"><div class="ch-ico">💬</div><div><span class="ch-lb">WhatsApp</span><span class="ch-vl">Scrivici su WhatsApp</span></div></a>
+      <a href="mailto:info@yumiphotography.it" class="ch"><div class="ch-ico">✉</div><div><span class="ch-lb">Email</span><span class="ch-vl">info@yumiphotography.it</span></div></a>
+      <a href="https://www.instagram.com/yumiphotography" class="ch" target="_blank"><div class="ch-ico">◎</div><div><span class="ch-lb">Instagram</span><span class="ch-vl">@yumiphotography</span></div></a>
+      <a href="https://www.matrimonio.com/fotografo-matrimonio/yumi-photography--e214417" class="ch" target="_blank"><div class="ch-ico">★</div><div><span class="ch-lb">Matrimonio.com</span><span class="ch-vl">5.0 · 22 recensioni verificate</span></div></a>
+    </div>
+  </div>
+  <div class="cf rr">
+    <h3>Inizia il<br>tuo viaggio</h3>
+    <div class="frow">
+      <div class="fg"><label>Nome</label><input type="text" placeholder="Sposa / Sposo"></div>
+      <div class="fg"><label>WhatsApp</label><input type="tel" placeholder="+39 000 000 0000"></div>
+    </div>
+    <div class="fg"><label>Email</label><input type="email" placeholder="vostranozze@email.it"></div>
+    <div class="frow">
+      <div class="fg"><label>Data matrimonio</label><input type="date"></div>
+      <div class="fg"><label>Servizio</label>
+        <select>
+          <option value="">Seleziona...</option>
+          <option>Reportage fotografico</option>
+          <option>Foto + Video</option>
+          <option>Pre/Post matrimonio</option>
+          <option>Pacchetto completo</option>
+        </select>
+      </div>
+    </div>
+    <div class="fg"><label>Location</label><input type="text" placeholder="Es. Roma, Tivoli, Castello..."></div>
+    <div class="fg"><label>La vostra storia</label><textarea placeholder="Come vi siete conosciuti? Che atmosfera sognate?"></textarea></div>
+    <button class="btn-sub" onclick="doSub(this)">Invia richiesta →</button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft-top">
+    <div>
+      <div class="ft-logo">Yumi <em>Photography</em></div>
+      <div class="ft-tag">Fotografi di matrimonio · Roma · Italia</div>
+    </div>
+    <div class="ft-cols">
+      <div class="ft-col">
+        <h5>Pagine</h5>
+        <a href="#about">Storia</a>
+        <a href="#gallery">Galleria</a>
+        <a href="#services">Servizi</a>
+        <a href="#faq">FAQ</a>
+        <a href="#reviews">Recensioni</a>
+        <a href="#contact">Contatti</a>
+      </div>
+      <div class="ft-col">
+        <h5>Contatti</h5>
+        <a href="mailto:info@yumiphotography.it">info@yumiphotography.it</a>
+        <a href="https://wa.me/393281234567" target="_blank">WhatsApp</a>
+        <a href="https://www.instagram.com/yumiphotography" target="_blank">Instagram</a>
+        <a href="https://www.matrimonio.com/fotografo-matrimonio/yumi-photography--e214417" target="_blank">Matrimonio.com ★ 5.0</a>
+      </div>
+      <div class="ft-col">
+        <h5>Studio</h5>
+        <p>Colonna, Roma</p>
+        <p>Tutta Italia & Estero</p>
+        <p>Risposta entro 24 ore</p>
+      </div>
+    </div>
+  </div>
+  <div class="ft-bot">
+    <p>© 2024 Yumi Photography — Elisa & Emanuele</p>
+    <p>Tutti i diritti riservati</p>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div id="lb">
+  <span class="lbx" onclick="cLb()">✕ chiudi</span>
+  <button class="lbb lb-p" onclick="lbN(-1)">‹</button>
+  <img id="lb-img" src="" alt="">
+  <button class="lbb lb-n" onclick="lbN(1)">›</button>
+  <div class="lb-cap" id="lb-cap"></div>
+</div>
+
+<script>
+// Cursor
+const dot=document.getElementById('dot'),ring=document.getElementById('ring')
+if(dot&&ring){
+  let mx=0,my=0,rx=0,ry=0
+  document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;dot.style.left=mx+'px';dot.style.top=my+'px'})
+  ;(function l(){rx+=(mx-rx)*.13;ry+=(my-ry)*.13;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(l)})()
+  document.querySelectorAll('a,button,.gi,.fq,.si,.ch').forEach(el=>{
+    el.addEventListener('mouseenter',()=>document.body.classList.add('h'))
+    el.addEventListener('mouseleave',()=>document.body.classList.remove('h'))
+  })
+}
+
+// Nav scroll
+window.addEventListener('scroll',()=>document.getElementById('nav').classList.toggle('s',scrollY>60),{passive:true})
+
+// Mobile nav
+function tM(){
+  const mn=document.getElementById('mnav'),b=document.getElementById('bur')
+  mn.classList.toggle('o');b.classList.toggle('x')
+}
+function cM(){document.getElementById('mnav').classList.remove('o');document.getElementById('bur').classList.remove('x')}
+
+// Reveal
+const obs=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('in')}),{threshold:.07})
+document.querySelectorAll('.rv,.rl,.rr').forEach(el=>obs.observe(el))
+
+// Gallery lightbox
+const imgs=[],caps=[]
+let li=0
+document.querySelectorAll('.g-grid .gi').forEach((el,i)=>{
+  const img=el.querySelector('img'),cap=el.querySelector('.gi-c')
+  imgs.push(img.src);caps.push(cap?.textContent||'')
+  el.addEventListener('click',()=>oLb(i))
+})
+function oLb(i){li=i;document.getElementById('lb-img').src=imgs[i];document.getElementById('lb-cap').textContent=caps[i];document.getElementById('lb').classList.add('o')}
+function cLb(){document.getElementById('lb').classList.remove('o')}
+function lbN(d){li=(li+d+imgs.length)%imgs.length;oLb(li)}
+document.getElementById('lb').addEventListener('click',e=>{if(e.target===document.getElementById('lb'))cLb()})
+document.addEventListener('keydown',e=>{if(e.key==='Escape')cLb();if(e.key==='ArrowLeft')lbN(-1);if(e.key==='ArrowRight')lbN(1)})
+
+// Services accordion
+function tSi(el){const o=el.classList.contains('o');document.querySelectorAll('.si').forEach(s=>s.classList.remove('o'));if(!o)el.classList.add('o')}
+
+// FAQ
+function tFq(el){const o=el.classList.contains('o');document.querySelectorAll('.fq').forEach(f=>f.classList.remove('o'));if(!o)el.classList.add('o')}
+
+// Form
+function doSub(btn){btn.textContent='✓ Inviato — risposta entro 24 ore';btn.style.background='#333';btn.disabled=true}
+</script>
+</body>
+</html>
